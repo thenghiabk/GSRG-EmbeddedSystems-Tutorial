@@ -1,0 +1,31 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='420' viewBox='0 0 900 420'>
+<rect width='900' height='420' fill='white'/>
+<text x='450.0' y='30' font-size='20' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>Every embedded program: sense → think → act, forever</text>
+<rect x='30' y='90' width='240' height='190' rx='12' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2.5'/>
+<text x='150' y='128' font-size='22' text-anchor='middle' font-weight='bold' fill='#1d4ed8' font-family='Helvetica, Arial, sans-serif'>SENSE</text>
+<text x='150' y='150' font-size='13' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif' font-style='italic'>inputs</text>
+<text x='150' y='190' font-size='13' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>digitalRead(button)</text>
+<text x='150' y='216' font-size='13' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>analogRead(pot)</text>
+<text x='150' y='242' font-size='13' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>dht.readTemperature()</text>
+<rect x='330' y='90' width='240' height='190' rx='12' fill='#ede9fe' stroke='#7c3aed' stroke-width='2.5'/>
+<text x='450' y='128' font-size='22' text-anchor='middle' font-weight='bold' fill='#7c3aed' font-family='Helvetica, Arial, sans-serif'>THINK</text>
+<text x='450' y='150' font-size='13' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif' font-style='italic'>your logic</text>
+<text x='450' y='190' font-size='13' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>if (temp &gt; limit) ...</text>
+<text x='450' y='216' font-size='13' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>debounce, thresholds</text>
+<text x='450' y='242' font-size='13' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>state machines</text>
+<rect x='630' y='90' width='240' height='190' rx='12' fill='#fee2e2' stroke='#d62828' stroke-width='2.5'/>
+<text x='750' y='128' font-size='22' text-anchor='middle' font-weight='bold' fill='#d62828' font-family='Helvetica, Arial, sans-serif'>ACT</text>
+<text x='750' y='150' font-size='13' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif' font-style='italic'>outputs</text>
+<text x='750' y='190' font-size='13' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>digitalWrite(led)</text>
+<text x='750' y='216' font-size='13' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>ledcWrite(pwm)</text>
+<text x='750' y='242' font-size='13' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>mqtt.publish(...)</text>
+<line x1='272' y1='185' x2='326' y2='185' stroke='#222' stroke-width='3' stroke-linecap='round'/>
+<polygon points='326,185 314.94726807196537,189.6730201077038 314.94726807196537,180.3269798922962' stroke='#222' stroke-width='1' fill='#222' stroke-linejoin='round'/>
+<line x1='572' y1='185' x2='626' y2='185' stroke='#222' stroke-width='3' stroke-linecap='round'/>
+<polygon points='626,185 614.9472680719654,189.6730201077038 614.9472680719654,180.3269798922962' stroke='#222' stroke-width='1' fill='#222' stroke-linejoin='round'/>
+<polyline points='750,282 750,330 150,330 150,290' stroke='#222' stroke-width='3' fill='none' stroke-linejoin='round'/>
+<line x1='150' y1='300' x2='150' y2='284' stroke='#222' stroke-width='3' stroke-linecap='round'/>
+<polygon points='150,284 154.6730201077038,295.05273192803463 145.3269798922962,295.05273192803463' stroke='#222' stroke-width='1' fill='#222' stroke-linejoin='round'/>
+<text x='450' y='352' font-size='15' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>repeat: this is loop()</text>
+<text x='450' y='395' font-size='13' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>setup() runs once at power-on;  loop() runs again and again, as long as the board has power.</text>
+</svg>

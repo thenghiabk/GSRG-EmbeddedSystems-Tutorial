@@ -1,0 +1,37 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='440' viewBox='0 0 900 440'>
+<rect width='900' height='440' fill='white'/>
+<text x='450.0' y='30' font-size='20' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>Lab 6 — the ESP32-S3 as a web server (HTTP polling)</text>
+<rect x='60' y='130' width='220' height='170' rx='14' fill='#f3f4f6' stroke='#374151' stroke-width='2'/>
+<text x='170' y='165' font-size='15' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>Phone / laptop</text>
+<text x='170' y='188' font-size='13' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>browser</text>
+<text x='170' y='230' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>JavaScript runs</text>
+<text x='170' y='246' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>fetch('/data')</text>
+<text x='170' y='262' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>every 2 seconds</text>
+<rect x='620' y='130' width='220' height='170' rx='14' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/>
+<text x='730' y='165' font-size='15' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>ESP32-S3</text>
+<text x='730' y='188' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>WebServer on port 80</text>
+<text x='730' y='225' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>/       → HTML page</text>
+<text x='730' y='247' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>/data   → JSON readings</text>
+<text x='730' y='269' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>/led?on=1 → switch LED</text>
+<line x1='290' y1='140' x2='610' y2='140' stroke='#1d4ed8' stroke-width='2' stroke-linecap='round'/>
+<polygon points='610,140 601.710451053974,143.50476508077784 601.710451053974,136.49523491922216' stroke='#1d4ed8' stroke-width='1' fill='#1d4ed8' stroke-linejoin='round'/>
+<text x='450' y='133' font-size='12' text-anchor='middle' font-weight='normal' fill='#1d4ed8' font-family='Helvetica, Arial, sans-serif'>GET /  (once)</text>
+<line x1='610' y1='176' x2='290' y2='176' stroke='#059669' stroke-width='2' stroke-linecap='round'/>
+<polygon points='290,176 298.28954894602595,172.49523491922216 298.28954894602595,179.50476508077784' stroke='#059669' stroke-width='1' fill='#059669' stroke-linejoin='round'/>
+<text x='450' y='169' font-size='12' text-anchor='middle' font-weight='normal' fill='#059669' font-family='Helvetica, Arial, sans-serif'>HTML page</text>
+<line x1='290' y1='212' x2='610' y2='212' stroke='#1d4ed8' stroke-width='2' stroke-linecap='round'/>
+<polygon points='610,212 601.710451053974,215.50476508077784 601.710451053974,208.49523491922216' stroke='#1d4ed8' stroke-width='1' fill='#1d4ed8' stroke-linejoin='round'/>
+<text x='450' y='205' font-size='12' text-anchor='middle' font-weight='normal' fill='#1d4ed8' font-family='Helvetica, Arial, sans-serif'>GET /data  (every 2 s)</text>
+<line x1='610' y1='248' x2='290' y2='248' stroke='#059669' stroke-width='2' stroke-linecap='round'/>
+<polygon points='290,248 298.28954894602595,244.49523491922216 298.28954894602595,251.50476508077784' stroke='#059669' stroke-width='1' fill='#059669' stroke-linejoin='round'/>
+<text x='450' y='241' font-size='12' text-anchor='middle' font-weight='normal' fill='#059669' font-family='Helvetica, Arial, sans-serif'>{"temp":24.1,"hum":55,"light":63}</text>
+<line x1='290' y1='284' x2='610' y2='284' stroke='#1d4ed8' stroke-width='2' stroke-linecap='round'/>
+<polygon points='610,284 601.710451053974,287.5047650807779 601.710451053974,280.4952349192221' stroke='#1d4ed8' stroke-width='1' fill='#1d4ed8' stroke-linejoin='round'/>
+<text x='450' y='277' font-size='12' text-anchor='middle' font-weight='normal' fill='#1d4ed8' font-family='Helvetica, Arial, sans-serif'>GET /led?on=1  (button click)</text>
+<rect x='330' y='330' width='240' height='50' rx='10' fill='#fef3c7' stroke='#b45309' stroke-width='2'/>
+<text x='450' y='352' font-size='13' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>Wi-Fi router (2.4 GHz)</text>
+<text x='450' y='370' font-size='11' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>both devices must be on it</text>
+<line x1='170' y1='300' x2='330' y2='355' stroke='#9ca3af' stroke-width='2' stroke-linecap='round' stroke-dasharray='5,4'/>
+<line x1='730' y1='300' x2='570' y2='355' stroke='#9ca3af' stroke-width='2' stroke-linecap='round' stroke-dasharray='5,4'/>
+<text x='450' y='420' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>The browser always asks; the device only answers. Devices behind a router can't be reached from outside.</text>
+</svg>

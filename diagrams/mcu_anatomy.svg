@@ -1,0 +1,37 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='430' viewBox='0 0 900 430'>
+<rect width='900' height='430' fill='white'/>
+<text x='450.0' y='30' font-size='20' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>Inside a microcontroller (ESP32-S3)</text>
+<rect x='250' y='70' width='400' height='300' rx='14' fill='#f8fafc' stroke='#334155' stroke-width='2.5'/>
+<text x='450' y='98' font-size='13' text-anchor='middle' font-weight='normal' fill='#64748b' font-family='Helvetica, Arial, sans-serif' font-style='italic'>one chip</text>
+<rect x='270' y='110' width='170' height='70' rx='8' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/>
+<text x='355.0' y='138' font-size='15' text-anchor='middle' font-weight='bold' fill='#1d4ed8' font-family='Helvetica, Arial, sans-serif'>CPU</text>
+<text x='355.0' y='160' font-size='11' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>2 × Xtensa LX7, 240 MHz</text>
+<rect x='460' y='110' width='170' height='70' rx='8' fill='#ede9fe' stroke='#7c3aed' stroke-width='2'/>
+<text x='545.0' y='138' font-size='15' text-anchor='middle' font-weight='bold' fill='#7c3aed' font-family='Helvetica, Arial, sans-serif'>Memory</text>
+<text x='545.0' y='160' font-size='11' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>512 KB SRAM · flash (program)</text>
+<rect x='270' y='200' width='170' height='70' rx='8' fill='#dcfce7' stroke='#16a34a' stroke-width='2'/>
+<text x='355.0' y='228' font-size='15' text-anchor='middle' font-weight='bold' fill='#16a34a' font-family='Helvetica, Arial, sans-serif'>GPIO</text>
+<text x='355.0' y='250' font-size='11' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>digital in/out pins</text>
+<rect x='460' y='200' width='170' height='70' rx='8' fill='#fef3c7' stroke='#b45309' stroke-width='2'/>
+<text x='545.0' y='228' font-size='15' text-anchor='middle' font-weight='bold' fill='#b45309' font-family='Helvetica, Arial, sans-serif'>ADC</text>
+<text x='545.0' y='250' font-size='11' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>analog → number (12-bit)</text>
+<rect x='270' y='290' width='170' height='60' rx='8' fill='#fee2e2' stroke='#d62828' stroke-width='2'/>
+<text x='355.0' y='318' font-size='15' text-anchor='middle' font-weight='bold' fill='#d62828' font-family='Helvetica, Arial, sans-serif'>Timers / PWM</text>
+<text x='355.0' y='340' font-size='11' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>LEDC, millis()</text>
+<rect x='460' y='290' width='170' height='60' rx='8' fill='#ccfbf1' stroke='#0f766e' stroke-width='2'/>
+<text x='545.0' y='318' font-size='15' text-anchor='middle' font-weight='bold' fill='#0f766e' font-family='Helvetica, Arial, sans-serif'>Radio + comms</text>
+<text x='545.0' y='340' font-size='11' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>Wi-Fi, BLE, UART, I2C, SPI, USB</text>
+<text x='120' y='200' font-size='16' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>Inputs</text>
+<text x='120' y='228' font-size='12' text-anchor='middle' font-weight='normal' fill='#475569' font-family='Helvetica, Arial, sans-serif'>button</text>
+<text x='120' y='248' font-size='12' text-anchor='middle' font-weight='normal' fill='#475569' font-family='Helvetica, Arial, sans-serif'>potentiometer</text>
+<text x='120' y='268' font-size='12' text-anchor='middle' font-weight='normal' fill='#475569' font-family='Helvetica, Arial, sans-serif'>LDR, DHT sensor</text>
+<line x1='175' y1='235' x2='262' y2='235' stroke='#222' stroke-width='2.5' stroke-linecap='round'/>
+<polygon points='262,235 253.71045105397403,238.50476508077784 253.71045105397403,231.49523491922216' stroke='#222' stroke-width='1' fill='#222' stroke-linejoin='round'/>
+<text x='780' y='200' font-size='16' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>Outputs</text>
+<text x='780' y='228' font-size='12' text-anchor='middle' font-weight='normal' fill='#475569' font-family='Helvetica, Arial, sans-serif'>LED</text>
+<text x='780' y='248' font-size='12' text-anchor='middle' font-weight='normal' fill='#475569' font-family='Helvetica, Arial, sans-serif'>buzzer</text>
+<text x='780' y='268' font-size='12' text-anchor='middle' font-weight='normal' fill='#475569' font-family='Helvetica, Arial, sans-serif'>Wi-Fi messages</text>
+<line x1='640' y1='235' x2='725' y2='235' stroke='#222' stroke-width='2.5' stroke-linecap='round'/>
+<polygon points='725,235 716.710451053974,238.50476508077784 716.710451053974,231.49523491922216' stroke='#222' stroke-width='1' fill='#222' stroke-linejoin='round'/>
+<text x='450' y='405' font-size='12' text-anchor='middle' font-weight='normal' fill='#475569' font-family='Helvetica, Arial, sans-serif'>A microcontroller = CPU + memory + peripherals on one chip, built to talk to the physical world through its pins.</text>
+</svg>

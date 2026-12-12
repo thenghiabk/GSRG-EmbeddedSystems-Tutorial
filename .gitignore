@@ -1,0 +1,49 @@
+# Secrets & local credentials (Wi-Fi, MQTT, API keys)
+.env
+.env.*
+secrets.h
+wifi_secrets.h
+arduino_secrets.h
+
+# Arduino IDE / CLI build outputs
+build/
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+*.lss
+*.sym
+*.o
+*.d
+*.a
+*.lst
+*.tmp
+.arduino/
+
+# PlatformIO (if used)
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editor / IDE & local notes config
+.vscode/
+.idea/
+.obsidian/
+.agents/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Logs & temporary files
+*.log
+*.bak

@@ -1,0 +1,44 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='520' viewBox='0 0 1000 520'>
+<rect width='1000' height='520' fill='white'/>
+<text x='500.0' y='30' font-size='20' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>Lab 7 — MQTT publish / subscribe</text>
+<rect x='390' y='170' width='220' height='130' rx='16' fill='#ccfbf1' stroke='#0f766e' stroke-width='2'/>
+<text x='500' y='215' font-size='17' text-anchor='middle' font-weight='bold' fill='#0f766e' font-family='Helvetica, Arial, sans-serif'>MQTT broker</text>
+<text x='500' y='240' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>broker.hivemq.com:1883</text>
+<text x='500' y='260' font-size='11' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>(or instructor's laptop)</text>
+<text x='500' y='282' font-size='11' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif' font-style='italic'>routes messages by topic</text>
+<rect x='40' y='100' width='230' height='100' rx='12' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/>
+<text x='155' y='135' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>ESP32-S3 (team1)</text>
+<text x='155' y='158' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>publishes telemetry</text>
+<text x='155' y='178' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>subscribes to cmd/led</text>
+<rect x='40' y='290' width='230' height='100' rx='12' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/>
+<text x='155' y='325' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>ESP32-S3 (team2)</text>
+<text x='155' y='348' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>same code,</text>
+<text x='155' y='368' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>different TEAM name</text>
+<rect x='730' y='100' width='230' height='100' rx='12' fill='#f3f4f6' stroke='#374151' stroke-width='2'/>
+<text x='845' y='135' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>MQTT Explorer</text>
+<text x='845' y='158' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>subscribes to se-workshop/#</text>
+<text x='845' y='178' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>sees every team</text>
+<rect x='730' y='290' width='230' height='100' rx='12' fill='#f3f4f6' stroke='#374151' stroke-width='2'/>
+<text x='845' y='325' font-size='14' text-anchor='middle' font-weight='bold' fill='#222' font-family='Helvetica, Arial, sans-serif'>Phone / dashboard</text>
+<text x='845' y='348' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>publishes "on" to</text>
+<text x='845' y='368' font-size='12' text-anchor='middle' font-weight='normal' fill='#222' font-family='Helvetica, Arial, sans-serif'>se-workshop/team1/cmd/led</text>
+<line x1='270' y1='135' x2='390' y2='195' stroke='#059669' stroke-width='2.5' stroke-linecap='round'/>
+<polygon points='390,195 381.01822342839233,194.42755819708958 384.152980614707,188.15804382446012' stroke='#059669' stroke-width='1' fill='#059669' stroke-linejoin='round'/>
+<text x='300' y='140' font-size='12' text-anchor='start' font-weight='bold' fill='#059669' font-family='Helvetica, Arial, sans-serif'>publish</text>
+<text x='155' y='222' font-size='12' text-anchor='middle' font-weight='normal' fill='#059669' font-family='Helvetica, Arial, sans-serif'>→ se-workshop/team1/telemetry</text>
+<line x1='610' y1='195' x2='730' y2='150' stroke='#059669' stroke-width='2.5' stroke-linecap='round'/>
+<polygon points='730,150 723.4688586300707,156.1922687608015 721.0076482758276,149.62904114948662' stroke='#059669' stroke-width='1' fill='#059669' stroke-linejoin='round'/>
+<text x='640' y='160' font-size='12' text-anchor='start' font-weight='bold' fill='#059669' font-family='Helvetica, Arial, sans-serif'>deliver</text>
+<line x1='270' y1='340' x2='390' y2='280' stroke='#059669' stroke-width='2.5' stroke-linecap='round'/>
+<polygon points='390,280 384.152980614707,286.8419561755399 381.01822342839233,280.5724418029104' stroke='#059669' stroke-width='1' fill='#059669' stroke-linejoin='round'/>
+<text x='155' y='412' font-size='12' text-anchor='middle' font-weight='normal' fill='#059669' font-family='Helvetica, Arial, sans-serif'>→ se-workshop/team2/telemetry</text>
+<line x1='730' y1='330' x2='610' y2='275' stroke='#d62828' stroke-width='2.5' stroke-linecap='round'/>
+<polygon points='610,275 618.9960142245708,275.26782096878236 616.0754604644144,281.63993826366914' stroke='#d62828' stroke-width='1' fill='#d62828' stroke-linejoin='round'/>
+<text x='680' y='320' font-size='12' text-anchor='end' font-weight='bold' fill='#d62828' font-family='Helvetica, Arial, sans-serif'>publish</text>
+<line x1='390' y1='240' x2='270' y2='180' stroke='#d62828' stroke-width='2.5' stroke-linecap='round'/>
+<polygon points='270,180 278.98177657160767,180.57244180291042 275.8470193852929,186.84195617553988' stroke='#d62828' stroke-width='1' fill='#d62828' stroke-linejoin='round'/>
+<text x='155' y='244' font-size='12' text-anchor='middle' font-weight='normal' fill='#d62828' font-family='Helvetica, Arial, sans-serif'>← cmd/led delivered → LED on</text>
+<text x='500' y='450' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>Publishers and subscribers never talk directly: everyone connects OUT to the broker, so devices behind a router work.</text>
+<text x='500' y='472' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>Topics:  se-workshop / team1 / telemetry   ·   + matches one level   ·   # matches everything below</text>
+<text x='500' y='494' font-size='12' text-anchor='middle' font-weight='normal' fill='#555' font-family='Helvetica, Arial, sans-serif'>Retained = broker keeps the last message.   Last Will = broker announces "offline" if you vanish.</text>
+</svg>
